@@ -75,4 +75,8 @@ else
 }
   return resultat;
 }
+
+if (typeof module !== "undefined") {
+    module.exports = CalculaTipo;
+}
   
